@@ -13,3 +13,23 @@ document.querySelectorAll('[data-full]').forEach(button=>button.addEventListener
 dialog?.querySelector('button').addEventListener('click',()=>dialog.close());
 dialog?.addEventListener('click',event=>{if(event.target===dialog){const r=dialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)dialog.close();}});
 dialog?.addEventListener('close',()=>opener?.focus());
+
+document.querySelectorAll('[data-mood]').forEach(button=>{
+  button.addEventListener('click',()=>{
+    const mood=button.dataset.mood;
+    document.querySelectorAll('[data-mood]').forEach(item=>item.setAttribute('aria-selected',String(item===button)));
+    document.querySelectorAll('[data-mood-panel]').forEach(panel=>{
+      panel.hidden=panel.dataset.moodPanel!==mood;
+    });
+  });
+});
+
+document.querySelectorAll('[data-discovery]').forEach(button=>{
+  button.addEventListener('click',()=>{
+    const tab=button.dataset.discovery;
+    document.querySelectorAll('[data-discovery]').forEach(item=>item.setAttribute('aria-selected',String(item===button)));
+    document.querySelectorAll('[data-discovery-panel]').forEach(panel=>{
+      panel.hidden=panel.dataset.discoveryPanel!==tab;
+    });
+  });
+});
