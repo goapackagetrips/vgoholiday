@@ -1,6 +1,6 @@
 # VgoHoliday
 
-A standalone, mobile-friendly Goa travel website for VgoHoliday and Babu. Independent of the CCTech website.
+A standalone, mobile-friendly Goa travel website for VgoHoliday and Babu. Owned by the customer’s goapackagetrips GitHub account.
 
 ## Local preview
 

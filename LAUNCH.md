@@ -1,11 +1,11 @@
 # VgoHoliday launch handover
 
 - Project folder: `D:\Goa website`
-- Separate repository: https://github.com/cctechitsolutions/vgoholiday
-- Live website: https://cctechitsolutions.github.io/vgoholiday/
-- Google Search Console property: `https://cctechitsolutions.github.io/vgoholiday/`
+- Separate repository: https://github.com/goapackagetrips/vgoholiday
+- Live website: https://goapackagetrips.github.io/vgoholiday/
+- Google Search Console property: `https://goapackagetrips.github.io/vgoholiday/`
 - Ownership verified using `public/google034b294473aa62c7.html`. Keep this file in the project and deployment.
-- Sitemap submitted: https://cctechitsolutions.github.io/vgoholiday/sitemap.xml
+- Sitemap submitted: https://goapackagetrips.github.io/vgoholiday/sitemap.xml
 - Google accepted the homepage indexing request and added it to its crawl queue on 18 December 2026.
 
 Google controls crawling and indexing. A submitted sitemap does not mean the pages already appear in search results. The first sitemap read showed “Couldn't fetch”; it was resubmitted after checking the public XML returns HTTP 200. Recheck this status in Search Console. The homepage indexing request was accepted separately.
