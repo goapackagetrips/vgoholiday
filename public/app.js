@@ -37,32 +37,17 @@ document.querySelectorAll('[data-discovery]').forEach(button=>{
 const slideshow=document.querySelector('.hero-slideshow');
 if(slideshow){
   const slides=[...slideshow.querySelectorAll('.hero-slide')];
-  const dots=[...slideshow.querySelectorAll('[data-slide]')];
-  const pauseButton=slideshow.querySelector('.slide-pause');
   const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
-  let current=0,paused=reducedMotion.matches,timer,hovered=false,focused=false;
+  let current=0,timer;
   function showSlide(index){
     current=(index+slides.length)%slides.length;
     slides.forEach((slide,i)=>{slide.classList.toggle('is-active',i===current);slide.setAttribute('aria-hidden',String(i!==current));});
-    dots.forEach((dot,i)=>dot.setAttribute('aria-pressed',String(i===current)));
-    slideshow.querySelector('.slide-caption').textContent=`${slides[current].dataset.slideTitle} · ${current+1} / ${slides.length}`;
   }
   function schedule(){
     clearInterval(timer);
-    pauseButton.textContent=paused?'Play':'Pause';
-    pauseButton.setAttribute('aria-label',paused?'Play slideshow':'Pause slideshow');
-    pauseButton.setAttribute('aria-pressed',String(paused));
-    if(!paused&&!hovered&&!focused&&!document.hidden)timer=setInterval(()=>showSlide(current+1),6000);
+    if(!reducedMotion.matches&&!document.hidden)timer=setInterval(()=>showSlide(current+1),3000);
   }
-  slideshow.querySelector('.slide-next').addEventListener('click',()=>{showSlide(current+1);schedule();});
-  slideshow.querySelector('.slide-previous').addEventListener('click',()=>{showSlide(current-1);schedule();});
-  dots.forEach((dot,i)=>dot.addEventListener('click',()=>{showSlide(i);schedule();}));
-  pauseButton.addEventListener('click',()=>{paused=!paused;schedule();});
-  slideshow.addEventListener('mouseenter',()=>{hovered=true;schedule();});
-  slideshow.addEventListener('mouseleave',()=>{hovered=false;schedule();});
-  slideshow.addEventListener('focusin',()=>{focused=true;schedule();});
-  slideshow.addEventListener('focusout',event=>{if(!slideshow.contains(event.relatedTarget)){focused=false;schedule();}});
   document.addEventListener('visibilitychange',schedule);
-  reducedMotion.addEventListener('change',event=>{paused=event.matches;schedule();});
+  reducedMotion.addEventListener('change',schedule);
   schedule();
 }
