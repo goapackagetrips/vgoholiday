@@ -7,7 +7,7 @@
 - Customer account: `goapackagetrips`, verified email `vgoholidaypackage@gmail.com`.
 - Customer Google ownership verified on 21 December 2026 using `public/google4778f1e3485190ef.html`. Keep this file in the project and deployment.
 - Sitemap submitted: https://goapackagetrips.github.io/vgoholiday/sitemap.xml
-- The customer-owned site deployed successfully. A fresh homepage indexing request was started on 21 December 2026.
+- The customer-owned site deployed successfully. Google accepted the new homepage indexing request into its priority crawl queue on 21 December 2026.
 
 Google controls crawling and indexing. A submitted sitemap does not mean the pages already appear in search results. The new property's first sitemap read showed “Couldn't fetch”, although the public XML returns HTTP 200. Recheck this status in the customer's Search Console.
 
