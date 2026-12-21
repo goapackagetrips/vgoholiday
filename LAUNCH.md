@@ -4,11 +4,14 @@
 - Separate repository: https://github.com/goapackagetrips/vgoholiday
 - Live website: https://goapackagetrips.github.io/vgoholiday/
 - Google Search Console property: `https://goapackagetrips.github.io/vgoholiday/`
-- Ownership verified using `public/google034b294473aa62c7.html`. Keep this file in the project and deployment.
+- Customer account: `goapackagetrips`, verified email `vgoholidaypackage@gmail.com`.
+- Customer Google ownership verified on 21 December 2026 using `public/google4778f1e3485190ef.html`. Keep this file in the project and deployment.
 - Sitemap submitted: https://goapackagetrips.github.io/vgoholiday/sitemap.xml
-- Google accepted the homepage indexing request and added it to its crawl queue on 18 December 2026.
+- The customer-owned site deployed successfully. A fresh homepage indexing request was started on 21 December 2026.
 
-Google controls crawling and indexing. A submitted sitemap does not mean the pages already appear in search results. The first sitemap read showed “Couldn't fetch”; it was resubmitted after checking the public XML returns HTTP 200. Recheck this status in Search Console. The homepage indexing request was accepted separately.
+Google controls crawling and indexing. A submitted sitemap does not mean the pages already appear in search results. The new property's first sitemap read showed “Couldn't fetch”, although the public XML returns HTTP 200. Recheck this status in the customer's Search Console.
+
+The repository was transferred from CCTech while preserving history. Previous commit authors remain in history. Future local commits use VgoHoliday's GitHub noreply email. The Git credential used to push can still belong to a collaborator; commit authorship and push authentication are separate. No customer password or access token is stored in this project.
 
 ## Everyday updates
 
@@ -19,7 +22,7 @@ Keep each unrelated project in its own D-drive folder and GitHub repository. Sto
 ## Details to collect from Babu
 
 1. A final custom domain, if desired. Buying one is a separate paid step.
-2. A portrait, business email and exact Google Maps pin.
+2. A portrait and exact Google Maps pin. Business email is already configured.
 3. Confirmed rates, availability and inclusions for the expanded catalogue, including additions beyond the original brochures.
 4. Written cancellation, refund and payment terms, plus property-specific amenities.
 
