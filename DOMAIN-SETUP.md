@@ -6,9 +6,9 @@ Hosting remains GitHub Pages in `goapackagetrips/vgoholiday`.
 
 ## Current status
 
-Hostinger now exposes the domain's DNS zone. The four GitHub Pages A records and www CNAME below have been saved. Existing email records were preserved. GitHub Pages has accepted `goahotelsbooking.in` as its custom domain; DNS checks and certificate provisioning are in progress.
+The four GitHub Pages A records and www CNAME below are saved in Hostinger. Existing email records were preserved. GitHub Pages has accepted `goahotelsbooking.in` as its custom domain, the DNS check passed, and the certificate is approved for both the main domain and www.
 
-The source URL and CNAME now use the custom domain. The GitHub Actions workflow derives canonical URLs from Pages settings. HTTPS enforcement must be enabled once the certificate is issued. Public DNS may continue returning cached results while the changes propagate.
+The source URL and CNAME now use the custom domain. The GitHub Actions workflow derives canonical URLs from Pages settings. HTTPS enforcement is enabled. Public DNS may continue returning cached results while the changes propagate.
 
 ## Configured DNS
 
@@ -20,7 +20,7 @@ The source URL and CNAME now use the custom domain. The GitHub Actions workflow 
 | A | @ | 185.199.111.153 |
 | CNAME | www | goapackagetrips.github.io |
 
-First inspect and preserve the existing zone. Replace only conflicting website records; retain unrelated mail and verification records. Configure `goahotelsbooking.in` as the repository's Pages custom domain. The workflow derives canonical URLs from Pages settings. Build and check, commit and push, verify DNS and both hostnames, and enable HTTPS once GitHub provisions the certificate.
+The original website A record was `2.57.91.91` with TTL 60, and www pointed to `goahotelsbooking.in` with TTL 300. Only these website targets were changed. The pre-existing `_dmarc` TXT, root SPF TXT and MX records were retained.
 
 After launch, update the handover and verify the new property in the customer's Google Search Console, then submit https://goahotelsbooking.in/sitemap.xml. Google determines indexing and ranking.
 
