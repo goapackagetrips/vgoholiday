@@ -36,7 +36,7 @@ Do not advertise specific hotel partnerships, star ratings, lowest-price guarant
 ## Next steps
 
 1. Check Search Console's indexing and query reports after Google has processed the new site. Use actual query impressions to refine this plan.
-2. Confirm and complete the existing Google Business Profile, or establish eligibility and accurate location details before creating one.
+2. The user clarified that the business handles online bookings only, arranging hotels and other service providers. Do not create a Google Business Profile for this online-only model. Google's eligibility rules require qualifying in-person customer contact. Focus on regular website search visibility.
 3. Add named property information and original photos when confirmed by the business. Keep price and booking terms current.
 4. Ask guests for honest reviews and maintain accurate business details across genuine listings.
 
@@ -54,3 +54,4 @@ Google guidance:
 - https://developers.google.com/search/docs/appearance/title-link
 - https://developers.google.com/search/docs/essentials/spam-policies
 - https://support.google.com/business/answer/7091
+- https://support.google.com/business/answer/13763036

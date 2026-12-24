@@ -21,7 +21,7 @@ On the latest follow-up, Search Console URL Inspection reported **URL is on Goog
 
 ## Local search follow-up
 
-Confirm whether VgoHoliday already has a Google Business Profile before creating another. Obtain the exact existing Google Maps listing or a confirmed map pin and real business hours. Keep the public name, address, phone and website consistent, add genuine business photos, and encourage honest customer reviews. Do not invent reviews, ratings or business credentials. No top ranking is guaranteed.
+The user clarified that VgoHoliday handles online bookings only, connecting customers with hotels and other service providers. The customer's Google account has zero managed business profiles. Do not create a Google Business Profile for an online-only business; Google's eligibility rules require qualifying in-person customer contact. The contact page and FAQ now direct enquiries to call, WhatsApp and email without inviting office visits. Keep public business details accurate, add genuine property information when confirmed, and do not invent reviews, ratings or credentials. No top ranking is guaranteed.
 
 The repository was transferred from CCTech while preserving history. Previous commit authors remain in history. Future local commits use VgoHoliday's GitHub noreply email. The Git credential used to push can still belong to a collaborator; commit authorship and push authentication are separate. No customer password or access token is stored in this project.
 
