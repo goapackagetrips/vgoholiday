@@ -2,7 +2,7 @@
 
 - Project folder: `D:\Goa website`
 - Separate repository: https://github.com/goapackagetrips/vgoholiday
-- Live website: https://goapackagetrips.github.io/vgoholiday/
+- Custom website address: https://goahotelsbooking.in/ (DNS and HTTPS activation in progress; see DOMAIN-SETUP.md)
 - Google Search Console property: `https://goapackagetrips.github.io/vgoholiday/`
 - Customer account: `goapackagetrips`, verified email `vgoholidaypackage@gmail.com`.
 - Customer Google ownership verified on 21 December 2026 using `public/google4778f1e3485190ef.html`. Keep this file in the project and deployment.
