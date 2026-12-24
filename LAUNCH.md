@@ -15,6 +15,8 @@ Google controls crawling, indexing and ranking. The new homepage was reported as
 
 Tour search titles now describe their actual activities and locations. The repeated South Goa coach-tour title on the Old Goa heritage page has been corrected. All 22 page titles are unique, and the sitemap contains 20 secure canonical URLs (excluding privacy and 404).
 
+Hotel/stay search content now covers Goa hotel-booking enquiries, Calangute rooms, family accommodation and 1BHK/2BHK apartments. Google accepted an indexing request for `stays.html` on 24 December 2026. The packages content also covers family, couple and group plans with a sample 3-night itinerary and quote-based inclusions. See SEO-SEARCH-PLAN.md for query groups and missing property details.
+
 ## Local search follow-up
 
 Confirm whether VgoHoliday already has a Google Business Profile before creating another. Obtain the exact existing Google Maps listing or a confirmed map pin and real business hours. Keep the public name, address, phone and website consistent, add genuine business photos, and encourage honest customer reviews. Do not invent reviews, ratings or business credentials. No top ranking is guaranteed.
