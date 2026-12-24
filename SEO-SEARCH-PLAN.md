@@ -25,6 +25,7 @@ The broad terms are competitive. Prioritisation here reflects how well a phrase 
 - Contextual links connect stays, packages, sightseeing and cruise pages.
 - The sitemap contains 20 secure canonical URLs. Titles are unique across all 22 HTML pages.
 - Search Console ownership is verified; the sitemap reports Success. Indexing requests are separate from actual indexing or ranking.
+- The latest URL Inspection for packages.html reports **URL is on Google**. No keyword-ranking or traffic claim has been verified.
 
 ## Accurate details still needed
 
