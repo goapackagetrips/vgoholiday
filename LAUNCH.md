@@ -3,14 +3,21 @@
 - Project folder: `D:\Goa website`
 - Separate repository: https://github.com/goapackagetrips/vgoholiday
 - Live website: https://goahotelsbooking.in/ (GitHub Pages custom domain, DNS validated, HTTPS enforced)
-- Existing Google Search Console property: `https://goapackagetrips.github.io/vgoholiday/`. Add the new custom domain property after migration.
+- Google Search Console property: `https://goahotelsbooking.in/`, verified under `vgoholidaypackage@gmail.com` on 24 December 2026.
+- Previous property retained: `https://goapackagetrips.github.io/vgoholiday/`.
 - Customer account: `goapackagetrips`, verified email `vgoholidaypackage@gmail.com`.
 - Customer Google ownership verified on 21 December 2026 using `public/google4778f1e3485190ef.html`. Keep this file in the project and deployment.
 - Previous sitemap submitted: https://goapackagetrips.github.io/vgoholiday/sitemap.xml
-- New sitemap: https://goahotelsbooking.in/sitemap.xml (not yet submitted under the new property)
-- The customer-owned site deployed successfully. Google accepted the new homepage indexing request into its priority crawl queue on 21 December 2026.
+- New sitemap: https://goahotelsbooking.in/sitemap.xml — submitted on 24 December 2026. Search Console reports **Success**, with **20 discovered pages**.
+- Google accepted the new custom-domain homepage indexing request into its priority crawl queue on 24 December 2026.
 
-Google controls crawling and indexing. A submitted sitemap does not mean the pages already appear in search results. The new property's first sitemap read showed “Couldn't fetch”, although the public XML returns HTTP 200. Recheck this status in the customer's Search Console.
+Google controls crawling, indexing and ranking. The new homepage was reported as “Discovered - currently not indexed” before the request; the successful request does not mean indexing has completed. Search Console's new property reports are still processing. The previous GitHub URL property had one indexed page and redirects to the custom domain.
+
+Tour search titles now describe their actual activities and locations. The repeated South Goa coach-tour title on the Old Goa heritage page has been corrected. All 22 page titles are unique, and the sitemap contains 20 secure canonical URLs (excluding privacy and 404).
+
+## Local search follow-up
+
+Confirm whether VgoHoliday already has a Google Business Profile before creating another. Obtain the exact existing Google Maps listing or a confirmed map pin and real business hours. Keep the public name, address, phone and website consistent, add genuine business photos, and encourage honest customer reviews. Do not invent reviews, ratings or business credentials. No top ranking is guaranteed.
 
 The repository was transferred from CCTech while preserving history. Previous commit authors remain in history. Future local commits use VgoHoliday's GitHub noreply email. The Git credential used to push can still belong to a collaborator; commit authorship and push authentication are separate. No customer password or access token is stored in this project.
 

@@ -22,7 +22,7 @@ The source URL and CNAME now use the custom domain. The GitHub Actions workflow 
 
 The original website A record was `2.57.91.91` with TTL 60, and www pointed to `goahotelsbooking.in` with TTL 300. Only these website targets were changed. The pre-existing `_dmarc` TXT, root SPF TXT and MX records were retained.
 
-After launch, update the handover and verify the new property in the customer's Google Search Console, then submit https://goahotelsbooking.in/sitemap.xml. Google determines indexing and ranking.
+Hostinger's registrant email verification is complete and its Domain Overview reports Active. Search Console verification for https://goahotelsbooking.in/ is complete under the customer's Google account. The sitemap submission reports Success with 20 discovered pages, and Google accepted the homepage indexing request. Google determines indexing and ranking. See LAUNCH.md for handover details.
 
 Official references:
 
