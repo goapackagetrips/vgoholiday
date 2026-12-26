@@ -1,6 +1,6 @@
 # Goa Stay & Trips
 
-A standalone, mobile-friendly Goa travel website for Goa Stay & Trips's online booking enquiries. Owned by the customer’s goapackagetrips GitHub account. Live at https://goahotelsbooking.in/.
+A standalone, mobile-friendly website for online booking enquiries with Goa Stay & Trips. Owned by the customer’s goapackagetrips GitHub account. Live at https://goahotelsbooking.in/.
 
 ## Local preview
 
@@ -20,9 +20,9 @@ Business details and the price display switch are in `site.config.json`. Tour an
 
 ## Publish
 
-Create a dedicated public repository called `vgoholiday`. Push this project to `main`, then select **Settings → Pages → Source → GitHub Actions**. The included workflow builds, checks and deploys `dist/`, deriving the canonical site URL from GitHub Pages.
+The existing dedicated repository is `goapackagetrips/vgoholiday`. Push approved source changes to `main`. GitHub Pages already uses **GitHub Actions**; the included workflow builds, checks and deploys `dist/`, deriving the canonical site URL from Pages settings.
 
-For a manual static deployment, set `url` in `site.config.json` to the live URL, run `npm run build`, and publish the contents of `dist/` with **Pages → Deploy from a branch → main → /(root)**. Keep the `images/` folder intact. Do not mix the two deployment methods.
+Keep the current Actions deployment and custom domain. Do not switch Pages to publish the source repository root: the generated website is in `dist/`. Keep the Google verification file and `public/CNAME` in the source.
 
 ## Google Search setup
 
@@ -32,6 +32,6 @@ The business currently handles online bookings only; do not create a Google Busi
 
 ## Content sources
 
-Customer reference: https://aistudio.google.com/apps/51539dc5-6f35-4f9d-96b1-1902d280f945. Reviewed as a photo library. Tour descriptions and starting rates transcribed from customer brochures and approved by the user. Public booking number: +91 9604038544.
+Customer reference: https://aistudio.google.com/apps/51539dc5-6f35-4f9d-96b1-1902d280f945. Reviewed as a photo library. Original brochure tours retain the customer-approved starting rates. Additional custom-trip ideas use quote-only pricing, with suggested stops and schedules to confirm. Hotel inventory and rates remain enquiry-based by the user's choice. Public booking number: +91 9604038544.
 
 Brochures may contain older offers or additional numbers. The website uses only the primary number and approved rates, with final booking details confirmed by the team.

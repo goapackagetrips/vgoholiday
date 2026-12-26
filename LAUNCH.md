@@ -7,6 +7,8 @@
 - Google's live homepage test passed: **URL is available to Google / Page can be indexed**. A new indexing request was accepted into the priority crawl queue after the rebrand. This is not confirmation that the homepage has been indexed or that Google's canonical selection has changed.
 - Performance report displayed 2 impressions and 1 click, with a chart covering 23–24 December and no query rows. The aggregate average position of 1 is based on those very few impressions; it does not establish a ranking for broad Goa hotel terms.
 - Check the homepage's Google-index inspection after a subsequent crawl to confirm the selected canonical. No top-20, top-10 or top-three keyword position has been established. The previously indexed packages page is a separate URL.
+- Follow-up URL Inspection now confirms **Page is indexed / URL is on Google** for both `stays.html` and `goa-guide.html`. The sitemap still reports **Success**, with 20 discovered pages and a last-read date of 25 December. The aggregate Page indexing report is still processing; it is not evidence of a further code failure.
+- DNS resolves to all four GitHub Pages addresses; www points to `goapackagetrips.github.io`. GitHub reports an approved certificate for both names and enforced HTTPS. No domain/DNS change is currently required.
 
 - Project folder: `D:\Goa website`
 - Separate repository: https://github.com/goapackagetrips/vgoholiday
@@ -41,14 +43,13 @@ Edit the source, run `npm run build` and `npm run check`, then commit and push t
 
 Keep each unrelated project in its own D-drive folder and GitHub repository. Store credentials in environment variables or the relevant service; never commit them. Keep an additional backup of original customer media.
 
-## Details to collect from Babu
+## Quote-based launch scope
 
-1. Custom domain purchased and connected: `goahotelsbooking.in`. Hosting remains GitHub Pages.
-2. A portrait and exact Google Maps pin. Business email is already configured.
-3. Confirmed rates, availability and inclusions for the expanded catalogue, including additions beyond the original brochures.
-4. Written cancellation, refund and payment terms, plus property-specific amenities.
+The user explicitly selected **Keep quote-based enquiries for now** on 26 December. Named hotel inventory, room rates, meal inclusions and fixed cancellation/refund policies are deferred until confirmed. The site tells visitors to obtain the exact property, total cost and booking terms before paying. Do not invent these details to complete a listing.
 
-The original approved brochure starting rates are North/South Goa coach tours ₹499, sunset/sundowner cruise ₹500, scuba/watersports ₹2,799, and the listed dinner cruise options. Additional catalogue pricing should be checked with Babu before treating it as a firm offer.
+The original approved brochure starting rates are North/South Goa coach tours ₹499, sunset/sundowner cruise ₹500, scuba/watersports ₹2,799, Dudhsagar ₹1,999, and the listed dinner cruise options. Six additional custom-trip ideas now use quote-only pricing and schedules. They show suggested stops and destination inspiration rather than implying an unrelated supplied brochure describes a confirmed departure.
+
+Live images, HTTP pages, robots/sitemap and mobile layouts passed. Local checks confirmed the three-second automatic slideshow with no manual controls, mobile menu, stay gallery, quote-only custom-trip pages and preserved brochure rates. The website prepares WhatsApp enquiries; it does not take payments or create instant reservations.
 
 ## Public name update
 
