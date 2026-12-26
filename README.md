@@ -30,6 +30,16 @@ The site includes crawlable HTML, unique page titles/descriptions, Organization 
 
 The business currently handles online bookings only; do not create a Google Business Profile without meeting Google's eligibility requirements. Add confirmed property names, locations, rates, amenities and cancellation/refund terms when supplied by the business. Do not invent ratings, reviews, certifications, partnerships or years of operation. See SEO-SEARCH-PLAN.md and LAUNCH.md for current search setup and follow-up details.
 
+## Stay search and shortlist
+
+The home page and stays page include a date, guest, room-count and total-budget search form. The collection data is in `scripts/stays.mjs`; `scripts/stay-browser.mjs` renders its crawlable HTML. Browser interactions and responsive styles are in `public/stay-browser.js` and `public/stay-browser.css`.
+
+The eight entries represent supplied stay types, not eight named hotels or live room inventory. Filters use the amenities described in that collection. Calangute/Goa searches show the collection; other areas produce an enquiry option instead of invented results. Dates, group size and budget are carried into WhatsApp quotes, rather than used to claim availability or matching prices.
+
+Visitors can save and compare up to three stay types. Only stay IDs are stored in local storage; no personal details or dates are saved there. The privacy page explains local storage and search parameters in URLs. All eight types and their quote links remain usable without JavaScript.
+
+Booking.com was reviewed for general hotel-search patterns. This implementation uses original page structure/styling and the customer's supplied accommodation material. It does not import Booking.com branding, hotel listings, prices, reviews or photos, and does not implement a reservation/payment/account backend.
+
 ## Content sources
 
 Customer reference: https://aistudio.google.com/apps/51539dc5-6f35-4f9d-96b1-1902d280f945. Reviewed as a photo library. Original brochure tours retain the customer-approved starting rates. Additional custom-trip ideas use quote-only pricing, with suggested stops and schedules to confirm. Hotel inventory and rates remain enquiry-based by the user's choice. Public booking number: +91 9604038544.

@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
+import {stays,stayFeatures} from './stays.mjs';
 const root=path.resolve('dist');
 const pages=fs.readdirSync(root).filter(f=>f.endsWith('.html')&&!/^google[a-f0-9]+\.html$/.test(f));
 const config=JSON.parse(fs.readFileSync('site.config.json','utf8'));
@@ -56,6 +57,17 @@ assert(fs.readFileSync(root+'/robots.txt','utf8').includes('Sitemap: '+base+'/si
 assert(fs.readFileSync(root+'/404.html','utf8').includes('<base href="'+home+'">'));checks++;
 assert(!fs.readFileSync(root+'/styles.css','utf8').includes('@import'));checks++;
 assert(pages.length===22);assert(!fs.readFileSync(root+'/index.html','utf8').includes('CCTech'));
+const stayHtml=fs.readFileSync(root+'/stays.html','utf8');
+assert.equal(new Set(stays.map(stay=>stay.id)).size,stays.length,'Stay IDs must be unique');checks++;
+for(const stay of stays){
+  assert.equal([...stayHtml.matchAll(new RegExp(`data-stay-id="${stay.id}"`,'g'))].length,1,`Exactly one result for ${stay.id}`);
+  assert(stay.features.every(feature=>Object.hasOwn(stayFeatures,feature)),`${stay.id}: supported preference filters`);checks+=2;
+}
+for(const file of ['index.html','stays.html']){
+  const html=fs.readFileSync(root+'/'+file,'utf8');
+  assert(html.includes('data-stay-search')&&html.includes('stay-browser.js')&&html.includes('stay-browser.css'),`${file}: stay search assets`);
+  for(const field of ['checkin','checkout','adults','children','rooms','budget'])assert(html.includes(`name="${field}"`),`${file}: search field ${field}`);checks+=7;
+}
 console.log(`Passed ${checks} metadata, canonical, link, anchor, sitemap and structured-data checks across ${pages.length} pages.`);
 
 

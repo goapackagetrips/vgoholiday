@@ -41,6 +41,8 @@ The repository was transferred from CCTech while preserving history. Previous co
 
 ## Everyday updates
 
+The hotel-browsing update adds home/stays search, validated arrival/departure dates, guest and room counts, budget preferences, stay-type/amenity filters, sorting and a three-item shortlist. WhatsApp enquiry links carry the selected types and travel details. Hotel inventory remains quote-based as authorised. Five viewport widths, search/filter URL restoration, local saved-list recovery, invalid inputs, photo gallery, keyboard dialog handling, no-JavaScript browsing and the existing separate enquiry form were checked before publication. The canonical page URLs and 20-page sitemap remain unchanged.
+
 Edit the source, run `npm run build` and `npm run check`, then commit and push to `main`. GitHub Actions deploys the result automatically. Avoid editing `dist/` directly because a build replaces generated files.
 
 Keep each unrelated project in its own D-drive folder and GitHub repository. Store credentials in environment variables or the relevant service; never commit them. Keep an additional backup of original customer media.
