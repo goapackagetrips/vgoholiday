@@ -2,6 +2,8 @@
 
 ## Latest Google diagnostic — 26 December 2026
 
+Latest follow-up: Google now reports a homepage crawl on **26 December 2026 at 3:38:38 PM**, with successful fetch, crawling allowed and indexing allowed. It still selects the old GitHub URL as canonical and reports the custom-domain root as not indexed. The inspection's sitemap field shows **Temporary processing error**, while the separate sitemap report previously showed Success and the live sitemap responds normally. Do not describe the accepted request as completed indexing or issue repeated requests to force selection. Google's canonical consolidation remains unresolved.
+
 - Search Console homepage inspection reports **not indexed: Duplicate, Google chose different canonical than user**. The indexed snapshot was crawled on 25 December and selected `https://goapackagetrips.github.io/vgoholiday/` rather than the custom-domain root.
 - Current HTTP verification confirms the old GitHub root permanently redirects (301) to `https://goahotelsbooking.in/`, www redirects to the same root, and the live homepage declares that root as canonical. These settings are already correct; do not remove them or add noindex to try to force a canonical change.
 - Google's live homepage test passed: **URL is available to Google / Page can be indexed**. A new indexing request was accepted into the priority crawl queue after the rebrand. This is not confirmation that the homepage has been indexed or that Google's canonical selection has changed.
