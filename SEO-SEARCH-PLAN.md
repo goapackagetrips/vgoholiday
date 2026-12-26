@@ -27,6 +27,16 @@ The broad terms are competitive. Prioritisation here reflects how well a phrase 
 - Search Console ownership is verified; the sitemap reports Success. Indexing requests are separate from actual indexing or ranking.
 - The latest URL Inspection for packages.html reports **URL is on Google**. No keyword-ranking or traffic claim has been verified.
 
+## Technical SEO maintenance
+
+- The online-only business is described as an Organization, with stable identifiers linking WebSite and individual WebPage, CollectionPage and ContactPage records. No hotel, storefront, rating or review data is invented.
+- Inner pages have matching visible and structured breadcrumb trails, including the Experiences parent for individual tour pages.
+- Internal home links use the preferred root URL rather than the duplicate index.html address.
+- Tour H1 headings describe the actual activity/location. Existing targeted titles and descriptions remain unique.
+- Google Fonts are linked directly from document heads with connection hints and font-display swap, removing the stylesheet import dependency. Package images have reserved dimensions.
+- Nested 404 pages use the deployment root for relative assets and links; they remain noindex and outside the sitemap.
+- The normal build check validates metadata, canonical URLs, links and anchors, sitemap coverage and structured-data consistency across all 22 pages.
+
 ## Accurate details still needed
 
 Actual hotel/property names, exact map locations, date-specific rates, amenities, inventory, real business hours and an existing Google Business Profile link have not been supplied. The user delegated routine editorial choices but did not confirm new property facts. Continue using room-type descriptions and custom quotes until accurate details are available.

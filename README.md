@@ -1,6 +1,6 @@
 # VgoHoliday
 
-A standalone, mobile-friendly Goa travel website for VgoHoliday and Babu. Owned by the customer’s goapackagetrips GitHub account.
+A standalone, mobile-friendly Goa travel website for VgoHoliday's online booking enquiries. Owned by the customer’s goapackagetrips GitHub account. Live at https://goahotelsbooking.in/.
 
 ## Local preview
 
@@ -26,12 +26,12 @@ For a manual static deployment, set `url` in `site.config.json` to the live URL,
 
 ## Google Search setup
 
-The site includes crawlable HTML, unique page titles/descriptions, TravelAgency JSON-LD, social metadata, robots.txt and a sitemap when the site URL is configured. After publication, verify the live URL in Google Search Console using an HTML verification file or tag, then submit `/sitemap.xml` and request indexing. Verification requires the business owner's Google account. Google controls crawling, indexing and ranking; none is guaranteed.
+The site includes crawlable HTML, unique page titles/descriptions, Organization and WebSite JSON-LD, per-page WebPage/CollectionPage/ContactPage data, visible and structured breadcrumbs, social metadata, robots.txt and a canonical sitemap. `npm run check` validates metadata uniqueness, canonical URLs, internal files and anchors, structured-data relationships and sitemap coverage. Search Console is verified for the custom domain and its sitemap has been accepted. Keep the existing Google verification file. Google controls crawling, indexing and ranking; none is guaranteed.
 
-Add the final website URL to an existing, verified Google Business Profile if the business has one. A custom domain can be configured later. Ask Babu for a confirmed map pin, business email, cancellation/refund terms, exact property amenities and a portrait before adding them. Do not invent ratings, reviews, certifications or years of operation.
+The business currently handles online bookings only; do not create a Google Business Profile without meeting Google's eligibility requirements. Add confirmed property names, locations, rates, amenities and cancellation/refund terms when supplied by the business. Do not invent ratings, reviews, certifications, partnerships or years of operation. See SEO-SEARCH-PLAN.md and LAUNCH.md for current search setup and follow-up details.
 
 ## Content sources
 
 Customer reference: https://aistudio.google.com/apps/51539dc5-6f35-4f9d-96b1-1902d280f945. Reviewed as a photo library. Tour descriptions and starting rates transcribed from customer brochures and approved by the user. Public booking number: +91 9604038544.
 
-Brochures may contain older offers or additional numbers. The website uses only the primary number and approved rates, with final booking details confirmed by Babu.
+Brochures may contain older offers or additional numbers. The website uses only the primary number and approved rates, with final booking details confirmed by the team.
