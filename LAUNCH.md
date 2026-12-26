@@ -1,5 +1,13 @@
 # Goa Stay & Trips launch handover
 
+## Latest Google diagnostic — 26 December 2026
+
+- Search Console homepage inspection reports **not indexed: Duplicate, Google chose different canonical than user**. The indexed snapshot was crawled on 25 December and selected `https://goapackagetrips.github.io/vgoholiday/` rather than the custom-domain root.
+- Current HTTP verification confirms the old GitHub root permanently redirects (301) to `https://goahotelsbooking.in/`, www redirects to the same root, and the live homepage declares that root as canonical. These settings are already correct; do not remove them or add noindex to try to force a canonical change.
+- Google's live homepage test passed: **URL is available to Google / Page can be indexed**. A new indexing request was accepted into the priority crawl queue after the rebrand. This is not confirmation that the homepage has been indexed or that Google's canonical selection has changed.
+- Performance report displayed 2 impressions and 1 click, with a chart covering 23–24 December and no query rows. The aggregate average position of 1 is based on those very few impressions; it does not establish a ranking for broad Goa hotel terms.
+- Check the homepage's Google-index inspection after a subsequent crawl to confirm the selected canonical. No top-20, top-10 or top-three keyword position has been established. The previously indexed packages page is a separate URL.
+
 - Project folder: `D:\Goa website`
 - Separate repository: https://github.com/goapackagetrips/vgoholiday
 - Live website: https://goahotelsbooking.in/ (GitHub Pages custom domain, DNS validated, HTTPS enforced)
