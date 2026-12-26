@@ -1,6 +1,6 @@
-# VgoHoliday
+# Goa Stay & Trips
 
-A standalone, mobile-friendly Goa travel website for VgoHoliday's online booking enquiries. Owned by the customer’s goapackagetrips GitHub account. Live at https://goahotelsbooking.in/.
+A standalone, mobile-friendly Goa travel website for Goa Stay & Trips's online booking enquiries. Owned by the customer’s goapackagetrips GitHub account. Live at https://goahotelsbooking.in/.
 
 ## Local preview
 

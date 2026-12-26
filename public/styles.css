@@ -11,6 +11,7 @@
 .package-body ul{list-style:none;padding:0;margin:0 0 20px}
 .package-body li{border-top:1px solid var(--line);padding:9px 0;font-size:12px;color:var(--muted)}
 .package-body li:before{content:'✓';color:#7d886b;margin-right:10px}
+.brand-icon{width:43px;height:43px;flex:none}.brand-wordmark{font-size:27px;letter-spacing:-1.2px;line-height:1.05}.brand-line{display:block;font-size:17px;font-weight:500;letter-spacing:.4px;margin-top:5px}.hero-content h1{font-size:clamp(40px,4.4vw,68px);line-height:1.06}.footer-brand{gap:12px}
 .guide-sections{display:grid;grid-template-columns:1fr 1fr;gap:30px;padding:40px 0 100px}
 .guide-section{border:1px solid var(--line);border-radius:9px;padding:32px;background:#f1f2e8}
 .guide-section h2{font-size:38px}

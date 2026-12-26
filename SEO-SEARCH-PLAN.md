@@ -76,7 +76,7 @@ Do not advertise specific hotel partnerships, star ratings, lowest-price guarant
 
 ## Research references
 
-Public operator pages were reviewed for how accommodation and package needs are described, not as evidence of VgoHoliday's inventory, inclusions or prices:
+Public operator pages were reviewed for how accommodation and package needs are described, not as evidence of Goa Stay & Trips's inventory, inclusions or prices:
 
 - https://goathrills.com/ — family, couple and group holiday categories.
 - https://konkanadventures.com/packages — duration-based itineraries combining stays and activities.
@@ -89,3 +89,7 @@ Google guidance:
 - https://developers.google.com/search/docs/essentials/spam-policies
 - https://support.google.com/business/answer/7091
 - https://support.google.com/business/answer/13763036
+
+## Public identity
+
+Public name: **Goa Stay & Trips**. The homepage describes Goa hotel booking, budget rooms and beachside stays. The previous public name has been removed from generated page branding and metadata; the existing customer email remains the booking contact. This rename preserves the domain and canonical URLs, rather than creating a new website or new indexable duplicates. It is not evidence of an improved Google ranking.

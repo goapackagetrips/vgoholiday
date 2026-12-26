@@ -15,11 +15,11 @@ ${page.file==='404.html'?'<base href="'+esc(base+'/')+'">':''}
 <title>${esc(page.title)}</title><meta name="description" content="${esc(page.desc)}">
 <meta name="theme-color" content="#123f3b"><meta name="robots" content="${page.file==='404.html'?'noindex,follow':'index,follow,max-image-preview:large'}">
 <link rel="canonical" href="${esc(url)}"><meta property="og:url" content="${esc(url)}">
-<meta property="og:type" content="website"><meta property="og:locale" content="en_IN"><meta property="og:site_name" content="VgoHoliday">
+<meta property="og:type" content="website"><meta property="og:locale" content="en_IN"><meta property="og:site_name" content="${esc(config.name)}">
 <meta property="og:title" content="${esc(page.title)}"><meta property="og:description" content="${esc(page.desc)}">
-<meta property="og:image" content="${esc(base)}/images/brand-holiday.jpg"><meta property="og:image:alt" content="VgoHoliday Goa holiday brand image">
+<meta property="og:image" content="${esc(base)}/images/goa-stay-share.jpg"><meta property="og:image:alt" content="Goa Stay &amp; Trips — Goa rooms and holiday packages">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(page.title)}">
-<meta name="twitter:description" content="${esc(page.desc)}"><meta name="twitter:image" content="${esc(base)}/images/brand-holiday.jpg">
+<meta name="twitter:description" content="${esc(page.desc)}"><meta name="twitter:image" content="${esc(base)}/images/goa-stay-share.jpg">
 <link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="preconnect" href="https://images.unsplash.com">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="${esc(fontStylesheet)}"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="slideshow.css">

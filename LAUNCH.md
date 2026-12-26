@@ -1,4 +1,4 @@
-# VgoHoliday launch handover
+# Goa Stay & Trips launch handover
 
 - Project folder: `D:\Goa website`
 - Separate repository: https://github.com/goapackagetrips/vgoholiday
@@ -23,9 +23,9 @@ Technical SEO maintenance now includes Organization/WebSite/page structured data
 
 ## Local search follow-up
 
-The user clarified that VgoHoliday handles online bookings only, connecting customers with hotels and other service providers. The customer's Google account has zero managed business profiles. Do not create a Google Business Profile for an online-only business; Google's eligibility rules require qualifying in-person customer contact. The contact page and FAQ now direct enquiries to call, WhatsApp and email without inviting office visits. Keep public business details accurate, add genuine property information when confirmed, and do not invent reviews, ratings or credentials. No top ranking is guaranteed.
+The user clarified that Goa Stay & Trips handles online bookings only, connecting customers with hotels and other service providers. The customer's Google account has zero managed business profiles. Do not create a Google Business Profile for an online-only business; Google's eligibility rules require qualifying in-person customer contact. The contact page and FAQ now direct enquiries to call, WhatsApp and email without inviting office visits. Keep public business details accurate, add genuine property information when confirmed, and do not invent reviews, ratings or credentials. No top ranking is guaranteed.
 
-The repository was transferred from CCTech while preserving history. Previous commit authors remain in history. Future local commits use VgoHoliday's GitHub noreply email. The Git credential used to push can still belong to a collaborator; commit authorship and push authentication are separate. No customer password or access token is stored in this project.
+The repository was transferred from CCTech while preserving history. Previous commit authors remain in history. Future local commits use Goa Stay & Trips's GitHub noreply email. The Git credential used to push can still belong to a collaborator; commit authorship and push authentication are separate. No customer password or access token is stored in this project.
 
 ## Everyday updates
 
@@ -41,3 +41,9 @@ Keep each unrelated project in its own D-drive folder and GitHub repository. Sto
 4. Written cancellation, refund and payment terms, plus property-specific amenities.
 
 The original approved brochure starting rates are North/South Goa coach tours ₹499, sunset/sundowner cruise ₹500, scuba/watersports ₹2,799, and the listed dinner cruise options. Additional catalogue pricing should be checked with Babu before treating it as a firm offer.
+
+## Public name update
+
+The customer confirmed that the previous name was not their brand and authorised a replacement. The public website now uses **Goa Stay & Trips**, with a service-led homepage heading for Goa hotel booking, budget rooms and beachside stays. Names in visible copy, page titles, social metadata, Organization/WebSite data and WhatsApp messages are updated consistently. The existing goahotelsbooking.in domain and page URLs remain the same.
+
+The existing booking email vgoholidaypackage@gmail.com remains an active customer contact. Do not invent a replacement mailbox or change account ownership as part of a cosmetic rename. The repository slug is an internal deployment identifier and remains unchanged. A new public name does not guarantee a top-three search position; Google must process the updated pages.

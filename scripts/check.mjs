@@ -10,6 +10,8 @@ const decode=s=>s.replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,
 const titles=new Set(),descriptions=new Set();let checks=0;
 for(const page of pages){
   const html=fs.readFileSync(path.join(root,page),'utf8');
+  assert(!/vgo\s*holidays?/i.test(html.replaceAll(config.email,'')),`${page}: obsolete public brand`);
+  assert(html.includes(`property="og:site_name" content="${config.name.replaceAll('&','&amp;')}"`),`${page}: consistent social site name`);checks+=2;
   for(const tag of ['<title>','name="description"','<h1>','application/ld+json','id="main-content"']){assert(html.includes(tag),`${page}: missing ${tag}`);checks++;}
   const url=base+'/'+(page==='index.html'?'':page);
   const title=decode(html.match(/<title>(.*?)<\/title>/s)[1]);
@@ -36,6 +38,7 @@ for(const page of pages){
   assert(Array.isArray(graph),`${page}: structured data graph`);
   const organization=graph.find(x=>x['@type']==='Organization');assert.equal(organization?.telephone,'+'+config.phone);assert.equal(organization?.email,config.email);assert.equal(organization?.url,home);
   const website=graph.find(x=>x['@type']==='WebSite');assert.equal(website?.url,home);assert.equal(website?.name,config.name);
+  assert.equal(organization?.name,config.name);checks++;
   const webPage=graph.find(x=>['WebPage','CollectionPage','ContactPage'].includes(x['@type']));assert.equal(webPage?.url,url);assert.equal(webPage?.name,title);assert.equal(webPage?.isPartOf?.['@id'],website['@id']);checks+=9;
   const breadcrumb=graph.find(x=>x['@type']==='BreadcrumbList');
   if(!['index.html','404.html'].includes(page)){

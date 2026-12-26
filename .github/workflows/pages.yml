@@ -1,4 +1,4 @@
-name: Deploy VgoHoliday to GitHub Pages
+name: Deploy Goa Stay & Trips to GitHub Pages
 on:
   push:
     branches: [main]

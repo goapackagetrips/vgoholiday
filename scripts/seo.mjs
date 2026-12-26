@@ -3,7 +3,7 @@ const pageLabels={
   'stays.html':'Goa rooms & apartments',
   'packages.html':'Goa holiday packages',
   'goa-guide.html':'Goa travel guide',
-  'contact.html':'Contact VgoHoliday',
+  'contact.html':'Contact Goa Stay & Trips',
   'privacy.html':'Privacy & booking information'
 };
 
@@ -28,13 +28,13 @@ export function structuredData(config,base,page,tourTitles){
   const crumbs=breadcrumbItems(base,page,tourTitles);
   const pageType=page.file==='contact.html'?'ContactPage':['tours.html','stays.html','packages.html'].includes(page.file)?'CollectionPage':'WebPage';
   const graph=[{
-    '@type':'Organization','@id':orgId,name:config.name,alternateName:'Vgo Holidays',url:home,
+    '@type':'Organization','@id':orgId,name:config.name,url:home,
     description:'Online booking enquiries for Goa rooms, holiday apartments, sightseeing, cruises and travel packages.',
     telephone:'+'+config.phone,email:config.email,
     logo:pageUrl(base,'favicon.svg'),
     contactPoint:{'@type':'ContactPoint',telephone:'+'+config.phone,email:config.email,contactType:'booking enquiries',areaServed:'Goa, India'}
   },{
-    '@type':'WebSite','@id':siteId,url:home,name:config.name,alternateName:'Vgo Holidays',
+    '@type':'WebSite','@id':siteId,url:home,name:config.name,
     inLanguage:'en-IN',publisher:{'@id':orgId}
   },{
     '@type':pageType,'@id':url+'#webpage',url,name:page.title,description:page.desc,
