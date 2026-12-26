@@ -37,7 +37,31 @@ The broad terms are competitive. Prioritisation here reflects how well a phrase 
 - Nested 404 pages use the deployment root for relative assets and links; they remain noindex and outside the sitemap.
 - The normal build check validates metadata, canonical URLs, links and anchors, sitemap coverage and structured-data consistency across all 22 pages.
 
-## Accurate details still needed
+## Hotel, budget, beach and meal search expansion
+
+Research checked on 26 December 2026. Public accommodation search/listing pages show budget, location, breakfast, resort type and cancellation as useful comparison categories. These observations support a qualitative vocabulary plan; they do not establish the latest Google search volumes, trends, ranking difficulty or the site's position. No Google autocomplete or Keyword Planner volume export was obtained.
+
+| User wording and related search phrases | Implementation |
+| --- | --- |
+| best hotel in Goa; best hotels in Goa; best resorts in Goa | Goa guide explains how to choose for the traveller's needs, with a hotel/resort/apartment comparison; stays FAQ links to it. No unsupported best-property award or ranking. |
+| cheap rooms in Goa; cheapest rooms in Goa; budget rooms in Calangute | Guide compares full-stay cost, dates, taxes, extras and cancellation; stays budget FAQ addresses enquiries. No lowest-price guarantee. |
+| beach side rooms; beachside rooms in Goa; rooms near Calangute beach | Guide and stays FAQ distinguish beach-area, beachfront and sea-view requests and explain how to check the exact location. |
+| best food and rooms in Goa; Goa hotels with breakfast; Goa rooms with meals | Guide explains meal plans, restaurant requests, dietary needs and apartment kitchens; stays adds a meal enquiry FAQ. No unconfirmed restaurant or meal inclusion. |
+| Goa hotel and tour packages; family rooms; apartment with kitchen | Existing relevant stays/packages content retained with contextual guide links. |
+
+Natural spellings are used rather than adding typos such as “goe” or the malformed phrase “best resort in hotel.” The guide title, description and main heading now describe choosing where to stay; the stays description includes budget and meal preferences. Useful content remains visible in HTML without JavaScript. No keyword-list blocks, duplicate keyword pages or invented property listings were added.
+
+Research examples:
+
+- https://www.makemytrip.com/hotels/area-budget-hotels-in-calangute-goa.html — budget, travel dates, breakfast and cancellation filters.
+- https://www.makemytrip.com/hotels/beachfront-hotels-in-goa.html — beach location, resort category and price comparison.
+- https://developers.google.com/search/docs/monitor-debug/trends-start — use search-interest research when relevant to the business.
+- https://support.google.com/trends/answer/4365533 — Trends values are sampled and normalised, not absolute search volumes.
+- https://developers.google.com/search/docs/fundamentals/creating-helpful-content — prioritise useful information for visitors.
+
+Use Search Console query impressions after Google processes these changes to decide which phrases actually bring this site visibility. Keyword inclusion does not establish indexing or a top-five/top-ten position.
+
+## Property information still needed
 
 Actual hotel/property names, exact map locations, date-specific rates, amenities, inventory, real business hours and an existing Google Business Profile link have not been supplied. The user delegated routine editorial choices but did not confirm new property facts. Continue using room-type descriptions and custom quotes until accurate details are available.
 
