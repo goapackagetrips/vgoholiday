@@ -14,6 +14,7 @@ This is a qualitative search-intent plan based on the business's supplied servic
 | Traveller type | Goa family packages; Goa couple packages; Goa group holiday package | packages.html |
 | Trip duration | Goa 3 nights 4 days package; Goa 4 nights 5 days family package | packages.html |
 | Day tours and experiences | North Goa sightseeing tour; South Goa tour; Goa scuba and watersports; Mandovi dinner cruise; Dudhsagar tour | tours.html and the corresponding experience page |
+| Boat and water activities | dolphin boat trip in Goa; jet ski ride Goa; banana boat ride Goa; bumper ride Goa; kayaking in Goa; private yacht charter Goa | tours.html and the six corresponding activity pages |
 
 The broad terms are competitive. Prioritisation here reflects how well a phrase matches the existing business and page, rather than a measured estimate of difficulty or demand.
 
@@ -93,3 +94,14 @@ Google guidance:
 ## Public identity
 
 Public name: **Goa Stay & Trips**. The homepage describes Goa hotel booking, budget rooms and beachside stays. The previous public name has been removed from generated page branding and metadata; the existing customer email remains the booking contact. This rename preserves the domain and canonical URLs, rather than creating a new website or new indexable duplicates. It is not evidence of an improved Google ranking.
+
+## Latest live search review — 27 December 2026
+
+- A manual Google search for `goahotelsbooking.in` showed this domain's stays, packages, guide, tours, contact, parasailing and food-walk pages. Titles still used the former name, so search presentation has not yet caught up with the published rebrand. This observation is not a ranking claim for broad hotel terms; results were personalised.
+- A separate manual search for `Goa Stay & Trips Calangute` did not show this domain among the first-page web results inspected. Do not promise that the new name already finds the site reliably.
+- Search Console Performance showed 4 impressions and 2 clicks, with a chart covering 23–25 December and no query rows. There is not enough query information to identify successful customer keywords. The aggregate position does not establish a ranking for any particular query.
+- The existing sitemap was submitted again once after the six-activity expansion; Google confirmed **Sitemap submitted successfully**. This does not confirm the 26 current sitemap URLs are all indexed.
+- The homepage inspection still reports Google's old GitHub canonical selection. Current HTTP redirects, canonical declarations, crawl permissions, verification file and 26 live sitemap URLs passed a fresh audit. Homepage indexing remains unresolved on Google's side.
+- The activities page now has a descriptive Goa tours/activity H1 and updated search description reflecting the expanded collection. Existing hotel, apartment, budget, meal and beach-area content remains accurate and quote-based.
+
+For someone who already knows the business, the currently verified Google query is `goahotelsbooking.in`. For a direct visit, use `https://goahotelsbooking.in/`. Broad service phrases above remain content targets, not verified first-page positions.

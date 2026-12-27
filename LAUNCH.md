@@ -1,6 +1,8 @@
 # Goa Stay & Trips launch handover
 
-## Latest Google diagnostic — 26 December 2026
+## Latest Google diagnostic — 27 December 2026
+
+Latest SEO/search review: a manual Google domain query showed several custom-domain inner pages, still with the old brand in their result titles. The new-name query was not confirmed on the first page inspected. Performance now shows 4 impressions / 2 clicks and no query rows (report chart through 25 December). The updated 26-URL sitemap was resubmitted once after the new activities; submission was accepted. All 26 live canonical URLs and redirect/404/ownership checks passed. The tours page heading and description were made more descriptive of the expanded activity collection. Homepage canonical consolidation remains pending; see SEO-SEARCH-PLAN.md for exact observations and limitations.
 
 Latest follow-up: Google now reports a homepage crawl on **26 December 2026 at 3:38:38 PM**, with successful fetch, crawling allowed and indexing allowed. It still selects the old GitHub URL as canonical and reports the custom-domain root as not indexed. The inspection's sitemap field shows **Temporary processing error**, while the separate sitemap report previously showed Success and the live sitemap responds normally. Do not describe the accepted request as completed indexing or issue repeated requests to force selection. Google's canonical consolidation remains unresolved.
 
