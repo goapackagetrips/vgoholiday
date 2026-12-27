@@ -25,5 +25,5 @@ ${page.file==='404.html'?'<base href="'+esc(base+'/')+'">':''}
 <link rel="stylesheet" href="${esc(fontStylesheet)}"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="slideshow.css">
 ${['index.html','stays.html'].includes(page.file)?'<link rel="stylesheet" href="stay-browser.css"><script src="stay-browser.js" defer></script>':''}
 <script type="application/ld+json">${JSON.stringify(schema).replace(/</g,()=>String.fromCharCode(92)+'u003c')}</script>
-</head><body><a class="skip-link" href="#main-content">Skip to content</a>${body}<dialog id="photo-dialog" aria-label="Stay photo viewer"><button class="dialog-close" aria-label="Close photo">Close ×</button><img alt="Full stay photo collage"></dialog></body></html>`;
+</head><body><a class="skip-link" href="#main-content">Skip to content</a>${body}<dialog id="photo-dialog" aria-label="Photo viewer"><button class="dialog-close" aria-label="Close photo">Close ×</button><img alt="Full supplied photo"></dialog></body></html>`;
 }

@@ -23,7 +23,7 @@ The broad terms are competitive. Prioritisation here reflects how well a phrase 
 - The stays page explains available room types, kitchen/apartment options, the enquiry process and what to confirm before paying.
 - The packages page describes couple, family and group plans, duration options, a sample 3-night itinerary and quote/inclusion questions.
 - Contextual links connect stays, packages, sightseeing and cruise pages.
-- The sitemap contains 20 secure canonical URLs. Titles are unique across all 22 HTML pages.
+- The sitemap now contains 26 secure canonical URLs. Titles are unique across all 28 HTML pages, including six newly supplied activity topics.
 - Search Console ownership is verified; the sitemap reports Success. Indexing requests are separate from actual indexing or ranking.
 - The latest URL Inspection for packages.html reports **URL is on Google**. No keyword-ranking or traffic claim has been verified.
 
@@ -35,7 +35,7 @@ The broad terms are competitive. Prioritisation here reflects how well a phrase 
 - Tour H1 headings describe the actual activity/location. Existing targeted titles and descriptions remain unique.
 - Google Fonts are linked directly from document heads with connection hints and font-display swap, removing the stylesheet import dependency. Package images have reserved dimensions.
 - Nested 404 pages use the deployment root for relative assets and links; they remain noindex and outside the sitemap.
-- The normal build check validates metadata, canonical URLs, links and anchors, sitemap coverage and structured-data consistency across all 22 pages.
+- The normal build check validates metadata, canonical URLs, links and anchors, sitemap coverage and structured-data consistency across all 28 pages.
 
 ## Hotel, budget, beach and meal search expansion
 

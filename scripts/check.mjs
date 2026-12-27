@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import {stays,stayFeatures} from './stays.mjs';
+import {additionalActivities,activityMedia} from './activity-updates.mjs';
 const root=path.resolve('dist');
 const pages=fs.readdirSync(root).filter(f=>f.endsWith('.html')&&!/^google[a-f0-9]+\.html$/.test(f));
 const config=JSON.parse(fs.readFileSync('site.config.json','utf8'));
@@ -56,7 +57,15 @@ assert.deepEqual([...locations].sort(),expected.sort());assert.equal(new Set(loc
 assert(fs.readFileSync(root+'/robots.txt','utf8').includes('Sitemap: '+base+'/sitemap.xml'));checks++;
 assert(fs.readFileSync(root+'/404.html','utf8').includes('<base href="'+home+'">'));checks++;
 assert(!fs.readFileSync(root+'/styles.css','utf8').includes('@import'));checks++;
-assert(pages.length===22);assert(!fs.readFileSync(root+'/index.html','utf8').includes('CCTech'));
+assert.equal(pages.length,22+additionalActivities.length);assert(!fs.readFileSync(root+'/index.html','utf8').includes('CCTech'));
+for(const activity of additionalActivities){
+  assert(fs.existsSync(path.join(root,activity.slug+'.html')),`${activity.slug}: detail page`);
+  assert(locations.includes(base+'/'+activity.slug+'.html'),`${activity.slug}: included in sitemap`);checks+=2;
+}
+for(const [slug,media] of Object.entries(activityMedia)){
+  const html=fs.readFileSync(path.join(root,slug+'.html'),'utf8');
+  for(const photo of media.gallery){assert(html.includes(`data-full="images/${photo.file}"`),`${slug}: full photo ${photo.file}`);checks++;}
+}
 const stayHtml=fs.readFileSync(root+'/stays.html','utf8');
 assert.equal(new Set(stays.map(stay=>stay.id)).size,stays.length,'Stay IDs must be unique');checks++;
 for(const stay of stays){

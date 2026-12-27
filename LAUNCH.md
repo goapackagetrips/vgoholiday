@@ -41,6 +41,8 @@ The repository was transferred from CCTech while preserving history. Previous co
 
 ## Everyday updates
 
+The latest activity/photo expansion adds six pages and brings the site to **28 HTML pages / 26 sitemap URLs**. New topics are dolphin boat trips, jet skis, banana rides, bumper rides, kayaking and private yachts. Fourteen distinct supplied images are distributed through homepage cards, a fourth slideshow image and relevant detail-page galleries. The slideshow interval remains three seconds with no manual controls. The previous Search Console discovery count of 20 predates this expansion; do not describe all 26 URLs as indexed without checking Google. Existing sitemap submission remains in place.
+
 The hotel-browsing update adds home/stays search, validated arrival/departure dates, guest and room counts, budget preferences, stay-type/amenity filters, sorting and a three-item shortlist. WhatsApp enquiry links carry the selected types and travel details. Hotel inventory remains quote-based as authorised. Five viewport widths, search/filter URL restoration, local saved-list recovery, invalid inputs, photo gallery, keyboard dialog handling, no-JavaScript browsing and the existing separate enquiry form were checked before publication. The canonical page URLs and 20-page sitemap remain unchanged.
 
 Edit the source, run `npm run build` and `npm run check`, then commit and push to `main`. GitHub Actions deploys the result automatically. Avoid editing `dist/` directly because a build replaces generated files.
