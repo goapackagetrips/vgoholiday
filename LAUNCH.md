@@ -1,6 +1,8 @@
 # Goa Stay & Trips launch handover
 
-## Latest Google diagnostic — 27 December 2026
+## Latest Google diagnostic — 28 December 2026
+
+After the keyword-content update, Search Console confirmed **Sitemap Success / 26 discovered pages**, with submitted and last-read dates of 27 December. The guide, packages and scuba/water-sports pages each report **URL is on Google / Page is indexed**. The homepage still reports the old GitHub canonical selection, last crawled on 26 December. Fresh indexing requests for the updated homepage, guide, packages and scuba pages were each accepted into the priority crawl queue on 28 December. This is confirmation of request acceptance, not confirmation that the revised content has been recrawled, that the homepage canonical has changed or that any keyword position is guaranteed.
 
 Latest SEO/search review: a manual Google domain query showed several custom-domain inner pages, still with the old brand in their result titles. The new-name query was not confirmed on the first page inspected. Performance now shows 4 impressions / 2 clicks and no query rows (report chart through 25 December). The updated 26-URL sitemap was resubmitted once after the new activities; submission was accepted. All 26 live canonical URLs and redirect/404/ownership checks passed. The tours page heading and description were made more descriptive of the expanded activity collection. Homepage canonical consolidation remains pending; see SEO-SEARCH-PLAN.md for exact observations and limitations.
 

@@ -124,3 +124,7 @@ Public name: **Goa Stay & Trips**. The homepage describes Goa hotel booking, bud
 - The activities page now has a descriptive Goa tours/activity H1 and updated search description reflecting the expanded collection. Existing hotel, apartment, budget, meal and beach-area content remains accurate and quote-based.
 
 For someone who already knows the business, the currently verified Google query is `goahotelsbooking.in`. For a direct visit, use `https://goahotelsbooking.in/`. Broad service phrases above remain content targets, not verified first-page positions.
+
+## Crawl requests after the keyword update — 28 December 2026
+
+Google now reports the current sitemap as **Success with 26 discovered pages**. Updated-page crawl requests for the homepage, tourism guide, packages and scuba/water-sports page were all accepted into Google's priority crawl queue. The last three pages already report indexed status; the homepage's canonical selection remains unresolved. Google indexes pages and then chooses relevant results for a search. There is no per-keyword switch that guarantees this site will appear for a supplied phrase. Do not repeatedly submit the same unchanged URLs to try to accelerate processing.
