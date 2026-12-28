@@ -1,4 +1,5 @@
 const pageLabels={
+  'reviews.html':'Customer reviews',
   'tours.html':'Goa experiences',
   'stays.html':'Goa rooms & apartments',
   'packages.html':'Goa holiday packages',

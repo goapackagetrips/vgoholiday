@@ -57,7 +57,7 @@ assert.deepEqual([...locations].sort(),expected.sort());assert.equal(new Set(loc
 assert(fs.readFileSync(root+'/robots.txt','utf8').includes('Sitemap: '+base+'/sitemap.xml'));checks++;
 assert(fs.readFileSync(root+'/404.html','utf8').includes('<base href="'+home+'">'));checks++;
 assert(!fs.readFileSync(root+'/styles.css','utf8').includes('@import'));checks++;
-assert.equal(pages.length,22+additionalActivities.length);assert(!fs.readFileSync(root+'/index.html','utf8').includes('CCTech'));
+assert.equal(pages.length,23+additionalActivities.length);assert(!fs.readFileSync(root+'/index.html','utf8').includes('CCTech'));
 for(const activity of additionalActivities){
   assert(fs.existsSync(path.join(root,activity.slug+'.html')),`${activity.slug}: detail page`);
   assert(locations.includes(base+'/'+activity.slug+'.html'),`${activity.slug}: included in sitemap`);checks+=2;
