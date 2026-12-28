@@ -28,6 +28,25 @@ The broad terms are competitive. Prioritisation here reflects how well a phrase 
 - Search Console ownership is verified; the sitemap reports Success. Indexing requests are separate from actual indexing or ranking.
 - The latest URL Inspection for packages.html reports **URL is on Google**. No keyword-ranking or traffic claim has been verified.
 
+## Customer-supplied historical keyword list
+
+The customer supplied these ten phrases with “High” or “Very High” labels. No dated report, geographic settings, underlying values or monthly-volume evidence was provided, so the labels are not independently verified and are not published as facts on the website. The phrases are implemented as relevant page topics, not a hidden keyword list or a promise of rankings.
+
+| Supplied phrase | Content placement |
+| --- | --- |
+| Goa Tourist Places | Guide title, tourist-places heading and route suggestions |
+| Goa Tour Packages | Packages title and main heading |
+| Goa Hotels Booking | Existing natural “Goa hotel booking” wording on home/stays; no awkward repeated exact-match phrase |
+| Goa Tourism | Independent tourism-guide main heading and description; no official-authority claim |
+| Things to Do in Goa | Home experiences heading and guide introduction |
+| Goa Trip Package | Packages description, customisation FAQ and guide link |
+| Goa Water Sports | Scuba/watersports detail title and main heading |
+| Goa Sightseeing Packages | Packages planning section linking North/South Goa tours |
+| Goa Beaches | Guide beach section with existing beach-trip links |
+| Goa Nightlife | Informational guide section on evenings, cruises and what to confirm with venues |
+
+The nightlife section does not advertise unconfirmed nightclub tickets, events, drinks or opening schedules. Hotel and package prices remain quote-based where not confirmed by the supplied brochures. Canonical URLs and the 26-URL sitemap are unchanged.
+
 ## Technical SEO maintenance
 
 - The online-only business is described as an Organization, with stable identifiers linking WebSite and individual WebPage, CollectionPage and ContactPage records. No hotel, storefront, rating or review data is invented.
